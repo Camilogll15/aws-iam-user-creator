@@ -1,0 +1,12 @@
+# Archivos de credenciales y datos sensibles
+credentials_users.csv
+
+# Archivos genéricos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+venv/
+.venv/
